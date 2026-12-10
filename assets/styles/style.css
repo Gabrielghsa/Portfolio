@@ -289,8 +289,6 @@ img{
 
 }
 
-
-
 /* CABEÇALHO EXCLUSIVO DO PDF */
 .pdf__cabecalho {
     padding-bottom: 15px;
@@ -451,6 +449,43 @@ img{
     break-after: avoid;
     page-break-after: avoid;
 }
+
+
+/* CONTROLE DAS QUEBRAS DE PÁGINA */
+
+/* Mantém os títulos próximos do conteúdo */
+.pdf__documento .sobre__titulo {
+    break-after: avoid;
+    page-break-after: avoid;
+}
+
+/* Evita dividir experiências, projetos e cursos */
+.pdf__documento li {
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+/* Evita dividir parágrafos pequenos */
+.pdf__documento p {
+    orphans: 3;
+    widows: 3;
+}
+
+/* Mantém a descrição da carga horária unida */
+.pdf__documento .container__text__formacao > p {
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+/* Evita dividir seções menores */
+.pdf__documento .sobre__secao:nth-of-type(2),
+.pdf__documento .sobre__secao:nth-of-type(3),
+.pdf__documento .sobre__secao:nth-of-type(4),
+.pdf__documento .sobre__secao:nth-of-type(7) {
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
 
 
 .projetos {
