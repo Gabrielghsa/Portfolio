@@ -11,7 +11,7 @@ botaoDownload.addEventListener('click', ()=>{
     cabecalhoPDF.classList.add('pdf__cabecalho')
 
     cabecalhoPDF.innerHTML = `
-        <h1>Gabriel </h1>
+        <h1>Gabriel Henrique Santos de Assis</h1>
 
         <p class="pdf__subtitulo">
             Estudante de Análise e Desenvolvimento de Sistemas
@@ -20,12 +20,12 @@ botaoDownload.addEventListener('click', ()=>{
         <div class="pdf__contatos">
             <span>
                 <i class="fa-solid fa-phone"></i>
-                (31) 
+                (31) 98211-8594
             </span>
 
             <span>
                 <i class="fa-solid fa-envelope"></i>
-                
+                ghassis2018@gmail.com
             </span>
 
             <span>
