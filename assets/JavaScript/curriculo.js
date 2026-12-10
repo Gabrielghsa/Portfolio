@@ -63,7 +63,7 @@ botaoDownload.addEventListener('click', ()=>{
                  avoid: [
                 '.sobre__secao:nth-of-type(2)',
                 '.sobre__secao:nth-of-type(3)',
-                '.sobre__secao:nth-of-type(4)',
+                //'.sobre__secao:nth-of-type(4)',
                 '.sobre__secao:nth-of-type(7)',
                 '.sobre__secao li',
                 '.container__text__formacao > p'
