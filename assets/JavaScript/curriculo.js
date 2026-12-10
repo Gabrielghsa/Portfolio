@@ -1,6 +1,6 @@
 const botaoDownload = document.getElementById('baixar-curriculo')
 
-botaoDownload.addEventListener('click', ()=>{
+botaoDownload.addEventListener('click', async()=>{
     const curriculo = document.querySelector('.container').cloneNode(true)
     curriculo.classList.add('pdf__curriculo')
     const conteudoPDF = document.createElement('div')
@@ -71,6 +71,16 @@ botaoDownload.addEventListener('click', ()=>{
             }
         }
 
-        html2pdf().set(opcoes).from(conteudoPDF).save()
+        const temaEscuro = document.body.classList.contains('dark')
+        document.body.classList.remove('dark')
+
+        try{
+            await html2pdf().set(opcoes).from(conteudoPDF).save()
+        }finally{
+            if(temaEscuro)
+                document.body.classList.add('dark')
+        }
+
+        
 
 })
