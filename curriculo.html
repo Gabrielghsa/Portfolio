@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="estilos/style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Currículo | Gabriel Assis</title>
+    <link rel="stylesheet" href="assets/styles/style.css">
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 <body>
     <header class="cabecalho">
@@ -15,42 +15,76 @@
             <a class="cabecalho__menu_link" href="sobre.html">Sobre mim</a>
             <a class="cabecalho__menu_link" href="curriculo.html">Currículo</a>
             <a class="cabecalho__menu_link" href="projetos.html">Projetos</a>
+            <button id="toggle" class="button cabecalho__menu_link">
+                <i id="icone-tema" class="fa-solid fa-moon"></i>
+            </button>
         </nav>
     </header>
 
     <main class="container">
         <section class="container__text">
+            <button class="curriculo__botao"
+                id="baixar-curriculo" data-html2pdf-ignore>
+                <i class="fa-solid fa-download"></i>
+                Baixar currículo em PDF
+            </button>
             <h1 class="container__text__title">Currículo</h1>
-
             <article class="sobre__secao">
                 <span class="sobre__numero">01 / APRESENTAÇÃO</span>
                 <h2 class="sobre__titulo">Resumo profissional</h2>
+
                 <p class="container__text__paragraph">
-                    Iniciei minha trajetória profissional aos 16 anos como estagiário na Caixa
-                    Econômica Federal, com foco em atendimento ao cliente e gestão de
-                    documentos. Em seguida, atuei como Operador de Loja, aprimorando
-                    competências de organização, comunicação e resolução de problemas.
-                    Atualmente, sou estudante de Análise e Desenvolvimento de Sistemas
-                    (ADS) e busco oportunidades para aplicar meus conhecimentos, adquirir
-                    experiência prática e desenvolver minha carreira na área de tecnologia.
+                    Iniciei minha trajetória profissional aos 16 anos como estagiário
+                    na Caixa Econômica Federal, com foco em atendimento ao cliente,
+                    organização e gestão de documentos. Posteriormente, atuei como
+                    Operador de Loja na Superluna Supermercados, aprimorando
+                    competências de organização, comunicação, controle de estoque
+                    e resolução de problemas.
+
+                    Atualmente, sou estudante de Análise e Desenvolvimento de
+                    Sistemas na PUC Minas e busco oportunidades de estágio na
+                    área de tecnologia, especialmente em Análise de Sistemas,
+                    para aplicar meus conhecimentos técnicos, desenvolver
+                    experiência prática em ambientes corporativos e contribuir
+                    com soluções que apoiem o desenvolvimento organizacional.
                 </p>
+
+                <h3 class="sobre__titulo">Objetivo profissional</h3>
+                <p class="container__text__paragraph">
+                    Busco uma oportunidade de estágio em Análise de Sistemas ou Desenvolvimento de Software, 
+                    na qual possa aplicar e aprimorar meus conhecimentos em programação, desenvolvimento web e fundamentos de Engenharia de Software. 
+                    Tenho interesse em participar de projetos, contribuir para a análise e desenvolvimento de soluções tecnológicas e 
+                    adquirir experiência prática em ambientes corporativos. Busco evoluir profissionalmente, desenvolver novas habilidades e 
+                    colaborar com a equipe na construção de soluções eficientes que atendam às necessidades da organização.
+                </p>
+
             </article>
 
             <article class="sobre__secao">
                 <span class="sobre__numero">02 / TRAJETÓRIA PROFISSIONAL</span>
                 <h2 class="sobre__titulo">Experiências profissionais</h2>
-
                 <ul class="container__text__paragraph">
+
                     <li>
-                        <strong>Estagiário — Caixa Econômica Federal</strong>
-                        <p>01/2019 a 12/2020</p>
-                        <p>Atendimento ao cliente e gestão de documentos.</p>
+                        <strong>Estagiário de Ensino Médio — Caixa Econômica Federal</strong>
+                        <p>Jan/2019 – Dez/2020</p>
+
+                        <p>
+                            Atendimento ao cliente; organização e gestão de documentos;
+                            apoio às atividades administrativas e suporte às rotinas
+                            operacionais.
+                        </p>
                     </li>
 
                     <li>
-                        <strong>Operador de loja — Superluna Supermercados</strong>
-                        <p>12/2023 a 12/2024</p>
-                        <p>Reposição de estoque e gestão de validade.</p>
+                        <strong>Operador de Loja — Superluna Supermercados</strong>
+                        <p>Dez/2023 – Dez/2024</p>
+
+                        <p>
+                            Reposição e organização de mercadorias; controle de estoque
+                            e validade de produtos; atendimento ao público e apoio às
+                            rotinas operacionais da loja.
+                        </p>
                     </li>
                 </ul>
             </article>
@@ -61,106 +95,223 @@
                 <div class="container__text__formacao">
                     <ul class="container__text__paragraph">
                         <li>
-                            <strong>Ensino médio completo</strong>
+                            <strong>Análise e Desenvolvimento de Sistemas</strong>
+                            <p>
+                                Pontifícia Universidade Católica de Minas Gerais
+                                – PUC Minas.
+                            </p>
+
+                            <p>Fev/2026 – Previsão de conclusão: 2028.</p>
                         </li>
 
                         <li>
-                            <strong>Graduação em Análise e Desenvolvimento de Sistemas</strong>
-                            <p>Pontifícia Universidade Católica de Minas Gerais.</p>
-                            <p>Fev. de 2026 – 2028</p>
-                        </li>
-
-                        <li>
-                            <strong>HTML e CSS: Classes, posicionamentos e Flexbox</strong>
-                            — Alura Cursos
-                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/html-css-classes-posicionamento-flexbox/certificate"
-                                target="_blank">Com certificado</a>
-                        </li>
-
-                        <li>
-                            <strong>HTML e CSS: Ambientes de desenvolvimento, estrutura de arquivos e tags</strong>
-                            — Alura Cursos
-                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/html-css-ambiente-arquivos-tags/certificate"
-                                target="_blank">Certificado Alura</a>
-                        </li>
-
-                        <li>
-                            <strong>HTML e CSS: Cabeçalho, footer e variáveis CSS</strong>
-                            — Alura Cursos
-                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/html-css-cabecalho-footer-variaveis-css/certificate"
-                                target="_blank">Certificado Alura</a>
-                        </li>
-
-                        <li>
-                            <strong>HTML e CSS: Praticando HTML e CSS</strong>
-                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/html-css-praticando-html-css/certificate?lang=en"
-                                target="_blank">Certificado Alura</a>
-                        </li>
-
-                        <li>
-                            <strong>HTML e CSS: Trabalhando com responsividade e publicação de projetos</strong>
-                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/html-css-responsividade-publicacao-projetos/certificate"
-                                target="_blank">Certificado Alura</a>
-                        </li>
-
-                        <li>
-                            <strong>JavaScript: Aprendendo a programar</strong>
-                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/javascript-aprendendo-programar/certificate"
-                                target="_blank">Certificado Alura</a>
-                        </li>
-
-                        <li>
-                            <strong>Praticando arrays em JavaScript</strong>
-                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/praticando-javascript-arrays/certificate"
-                                target="_blank">Certificado Alura</a>
-                        </li>
-
-                        <li>
-                            <strong>JavaScript na web: Manipulando DOM</strong>
-                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/javascript-manipulacao-dom/certificate"
-                                target="_blank">Certificado Alura</a>
-                        </li>
-
-                        <li>
-                            <strong>React: Desenvolvendo com JavaScript</strong>
-                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/react-desenvolvendo-javascript/certificate"
-                                target="_blank">Certificado Alura</a>
-                        </li>
-
-                        <li>
-                            <strong>JavaScript: Programação Orientada a Objetos</strong>
-                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/javascript-programacao-orientada-objetos/certificate"
-                                target="_blank">Certificado Alura</a>
-                        </li>
-
-                        <li>
-                            <strong>JavaScript: Classes e heranças no desenvolvimento de aplicações com orientação a
-                                objetos</strong>
-                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/javascript-orientacao-a-objetos/certificate"
-                                target="_blank">Certificado Alura</a>
+                            <strong>Ensino Médio Completo.</strong>
                         </li>
                     </ul>
                 </div>
             </article>
 
             <article class="sobre__secao">
-                <span class="sobre__numero">04 / COMPETÊNCIAS</span>
+                <span class="sobre__numero">04 / CONHECIMENTOS TÉCNICOS</span>
+                <h2 class="sobre__titulo">Tecnologias e conhecimentos</h2>
+                <ul class="container__text__paragraph">
+                    <li>Lógica de Programação</li>
+                    <li>C#</li>
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                    <li>Desenvolvimento Web Responsivo</li>
+                    <li>Git e GitHub</li>
+                    <li>CRUD com JavaScript</li>
+                    <li>Fundamentos de Engenharia de Software</li>
+                    <li>Fundamentos de Hardware</li>
+                    <li>Metodologias Ágeis (Scrum)</li>
+                    <li>Pacote Office</li>
+                </ul>
+            </article>
+
+            <article class="sobre__secao">
+                <span class="sobre__numero">05 / PROJETOS ACADÊMICOS</span>
+                <h2 class="sobre__titulo">Projetos desenvolvidos</h2>
+                <ul class="container__text__paragraph">
+                    <li>
+                        <strong>Sistema Web Monitum</strong>
+
+                        <p>
+                            Desenvolvimento de um sistema web para gerenciamento de uma barbearia, 
+                            com funcionalidades de agendamento de serviços e reserva de produtos. O projeto utiliza HTML, 
+                            CSS e JavaScript no Front-end, Node.js e Express no Back-end e MySQL para gerenciamento do banco de dados.
+                        </p>
+
+                        <p>
+                            Participação no desenvolvimento de funcionalidades de agendamento e reserva de produtos, 
+                            implementação de operações CRUD, validações de dados, 
+                            integração entre Front-end e Back-end e gerenciamento de estoque, 
+                            aplicando conceitos de Engenharia de Software e desenvolvimento de aplicações web.
+                        </p>
+                    </li>
+
+                    <li>
+                        <strong>Sistema Web Nutricional</strong>
+
+                        <p>
+                            Projeto desenvolvido em equipe utilizando metodologias
+                            ágeis para criação de uma plataforma voltada à orientação
+                            nutricional.
+                        </p>
+
+                        <p>
+                            Desenvolvimento da interface web, participação no
+                            planejamento e organização das tarefas, aplicação
+                            de conceitos de HTML, CSS e JavaScript e trabalho
+                            colaborativo em equipe.
+                        </p>
+                    </li>
+
+                    <li>
+                        <strong>Aplicação Web CRUD</strong>
+
+                        <p>
+                            Desenvolvimento de aplicação web responsiva utilizando
+                            HTML, CSS e JavaScript para cadastro, consulta, edição
+                            e exclusão de dados, aplicando conceitos de manipulação
+                            do DOM e interatividade.
+                        </p>
+                    </li>
+                </ul>
+            </article>
+
+            <article class="sobre__secao">
+                <span class="sobre__numero">06 / CURSOS COMPLEMENTARES</span>
+                <h2 class="sobre__titulo">Formação complementar</h2>
+                <div class="container__text__formacao">
+                    <strong>Alura</strong>
+                    <ul class="container__text__paragraph">
+
+                        <li>
+                            <strong>HTML e CSS: Ambientes de desenvolvimento,
+                                estrutura de arquivos e tags</strong> – 8h
+                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/html-css-ambiente-arquivos-tags/certificate"
+                                target="_blank" rel="noopener noreferrer">
+                                Certificado
+                            </a>
+                        </li>
+
+                        <li>
+                            <strong>HTML e CSS: Classes, posicionamento e Flexbox</strong> – 8h
+                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/html-css-classes-posicionamento-flexbox/certificate"
+                                target="_blank" rel="noopener noreferrer">
+                                Certificado
+                            </a>
+                        </li>
+
+                        <li>
+                            <strong>HTML e CSS: Cabeçalho, footer e variáveis CSS</strong> – 6h
+                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/html-css-cabecalho-footer-variaveis-css/certificate"
+                                target="_blank" rel="noopener noreferrer">
+                                Certificado
+                            </a>
+                        </li>
+
+                        <li>
+                            <strong>HTML e CSS: Praticando HTML e CSS</strong> – 8h
+                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/html-css-praticando-html-css/certificate?lang=en"
+                                target="_blank" rel="noopener noreferrer">
+                                Certificado
+                            </a>
+                        </li>
+
+                        <li>
+                            <strong>HTML e CSS: Trabalhando com responsividade
+                                e publicação de projetos</strong> – 6h
+                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/html-css-responsividade-publicacao-projetos/certificate"
+                                target="_blank" rel="noopener noreferrer">
+                                Certificado
+                            </a>
+                        </li>
+
+                        <li>
+                            <strong>JavaScript: Aprendendo a programar</strong> – 20h
+                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/javascript-aprendendo-programar/certificate"
+                                target="_blank" rel="noopener noreferrer">
+                                Certificado
+                            </a>
+                        </li>
+
+                        <li>
+                            <strong>Praticando Arrays em JavaScript</strong> – 6h
+                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/praticando-javascript-arrays/certificate"
+                                target="_blank" rel="noopener noreferrer">
+                                Certificado
+                            </a>
+                        </li>
+
+                        <li>
+                            <strong>JavaScript na Web: Manipulando DOM</strong> – 6h
+                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/javascript-manipulacao-dom/certificate"
+                                target="_blank" rel="noopener noreferrer">
+                                Certificado
+                            </a>
+                        </li>
+
+                        <li>
+                            <strong>JavaScript: Programação Orientada a Objetos</strong> – 8h
+                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/javascript-programacao-orientada-objetos/certificate"
+                                target="_blank" rel="noopener noreferrer">
+                                Certificado
+                            </a>
+                        </li>
+
+                        <li>
+                            <strong>JavaScript: Classes e heranças no desenvolvimento
+                                de aplicações com orientação a objetos</strong> – 6h
+                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/javascript-orientacao-a-objetos/certificate"
+                                target="_blank" rel="noopener noreferrer">
+                                Certificado
+                            </a>
+                        </li>
+
+                        <li>
+                            <strong>React: Desenvolvendo com JavaScript</strong> – 6h
+                            <a href="https://cursos.alura.com.br/user/ghassis2020/course/react-desenvolvendo-javascript/certificate"
+                                target="_blank" rel="noopener noreferrer">
+                                Certificado
+                            </a>
+                        </li>
+
+                    </ul>
+
+                    <p class="container__text__paragraph">
+                        <strong>Carga horária total: 86 horas.</strong>
+                        Formação extracurricular em HTML, CSS e JavaScript,
+                        incluindo fundamentos de React.
+                    </p>
+                </div>
+            </article>
+
+            <article class="sobre__secao">
+                <span class="sobre__numero">07 / COMPETÊNCIAS</span>
                 <h2 class="sobre__titulo">Habilidades</h2>
                 <div class="container__text__habilidades">
                     <ul class="container__text__paragraph">
                         <li>Comunicação</li>
-                        <li>Proatividade</li>
                         <li>Organização</li>
+                        <li>Proatividade</li>
+                        <li>Trabalho em equipe</li>
                         <li>Facilidade com ferramentas digitais</li>
-                        <li>Pacote Office</li>
+                        <li>Aprendizado contínuo</li>
+                        <li>Resolução de problemas</li>
+                        <li>Atenção aos detalhes</li>
                     </ul>
                 </div>
             </article>
         </section>
     </main>
+
     <footer class="rodape">
         <h2 class="rodape__titulo">Informações de contato</h2>
         <ul class="rodape__informacoes">
+
             <li class="rodape__item">
                 <i class="fa-solid fa-user"></i>
                 <span>Gabriel Henrique Santos de Assis</span>
@@ -188,6 +339,8 @@
         </ul>
     </footer>
 
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="assets/JavaScript/index.js"></script>
+    <script src="assets/JavaScript/curriculo.js"></script>
 </body>
-
 </html>

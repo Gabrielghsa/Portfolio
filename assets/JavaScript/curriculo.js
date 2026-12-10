@@ -1,0 +1,69 @@
+const botaoDownload = document.getElementById('baixar-curriculo')
+
+botaoDownload.addEventListener('click', ()=>{
+    const curriculo = document.querySelector('.container').cloneNode(true)
+    curriculo.classList.add('pdf__curriculo')
+    const conteudoPDF = document.createElement('div')
+    conteudoPDF.classList.add('pdf__documento')
+
+    curriculo.querySelector('#baixar-curriculo').remove()
+    const cabecalhoPDF = document.createElement('header')
+    cabecalhoPDF.classList.add('pdf__cabecalho')
+
+    cabecalhoPDF.innerHTML = `
+        <h1>Gabriel Henrique Santos de Assis</h1>
+
+        <p class="pdf__subtitulo">
+            Estudante de Análise e Desenvolvimento de Sistemas
+        </p>
+
+        <div class="pdf__contatos">
+            <span>
+                <i class="fa-solid fa-phone"></i>
+                (31) 98211-8594
+            </span>
+
+            <span>
+                <i class="fa-solid fa-envelope"></i>
+                ghassis2018@gmail.com
+            </span>
+
+            <span>
+                <i class="fa-solid fa-location-dot"></i>
+                Igarapé - MG
+            </span>
+
+            <span>
+                <i class="fa-solid fa-calendar"></i>
+                24 anos
+            </span>
+        </div>`
+
+        conteudoPDF.appendChild(cabecalhoPDF)
+        conteudoPDF.appendChild(curriculo)
+
+        const opcoes = {
+            margin: [20, 20, 20, 20],
+            filename: 'Curriculo-Gabriel-Assis.pdf',
+            image:{
+                type: 'jpeg',
+                quality: 0.98
+            },
+            html12canvas: {
+                scale: 2,
+                useCORS: true
+            },
+            jsPDF:{
+                unit: 'mm',
+                format: 'a4',
+                orientation: 'portrait'
+            },
+            pagebreak:{
+                mode: ['css', 'legacy'],
+                avoid: ['sobre__secao', 'li']
+            }
+        }
+
+        html2pdf().set(opcoes).from(conteudoPDF).save()
+
+})

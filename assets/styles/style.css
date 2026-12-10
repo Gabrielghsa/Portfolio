@@ -8,10 +8,17 @@
     --cor-tercearia: #22D4FD;
     --cor-hover: #22D4FD; */
 
-    --cor-primaria: #000000;
+   /*  --cor-primaria: #000000;
     --cor-secundaria: #EFECE3;
     --cor-tercearia: #8FABD4;
-    --cor-hover: #4A70A9;
+    --cor-hover: #4A70A9; */
+
+    /* Cores modo claro */
+    --cor-primaria: #f0fdfa;
+    --cor-secundaria: #083d3b;
+    --cor-tercearia: #115e59;
+    --cor-hover: #14b8a6;
+    --cor-hover-after: #2ca08e; 
 
     /* --font-primaria: 'Times New Roman', Times, serif;
     --font-secundaria: 'Krona one', sans-serif; */
@@ -26,10 +33,52 @@
     box-sizing: border-box;
 }
 
+body.dark{
+    --cor-primaria: #111827;
+    --cor-secundaria: #ccd0d8c7;
+    --cor-tercearia: #d1d5db;
+    --cor-hover: #f9f1fb;
+    --cor-hover-after: #5eead4; 
+}
+
+.button {
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: transparent;
+    color: var(--cor-tercearia);
+
+    outline: none;
+    box-shadow: none;
+    -webkit-tap-highlight-color: transparent;
+
+    transition: color 0.35s ease;
+}
+
+.button:hover {
+    background-color: transparent;
+    color: var(--cor-secundaria);
+    box-shadow: none;
+}
+
+.button:focus,
+.button:focus-visible,
+.button:active {
+    outline: none;
+    box-shadow: none;
+}
+
+.button i {
+    display: block;
+    transition: transform 0.35s ease;
+}
+
+
 body{
     
     background-color: var(--cor-primaria);
     color: var(--cor-secundaria);
+    transition: background-color 0.65s ease, color 0.65s ease;
 }
 
 img{
@@ -66,6 +115,21 @@ img{
 .cabecalho__menu_link:hover{
     color: var(--cor-secundaria);
     transform: translateY(-3px);
+}
+
+.cabecalho__menu_link::after{
+    content: '';
+    position: absolute;
+    bottom:  -4px;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--cor-hover-after);
+    transition: width 0.3s ease-in-out;
+}
+
+.cabecalho__menu_link:hover::after{
+    width: 100%;
 }
 
 .titulo-destaque{
@@ -183,8 +247,211 @@ img{
     line-height: 1.7;
 }
 
+.curriculo__botao {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
 
-/* PÁGINA DE PROJETOS */
+    width: fit-content;
+    height: auto;
+
+    padding: 12px 20px;
+    margin: 20px 0;
+
+    background-color: var(--cor-secundaria);
+    color: var(--cor-primaria) !important;
+
+    border: 1px solid var(--cor-hover-after);
+    border-radius: 8px;
+
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+
+    line-height: normal;
+    text-align: center;
+    white-space: nowrap;
+
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.curriculo__botao span,
+.curriculo__botao i {
+    color: var(--cor-primaria);
+}
+
+.curriculo__botao:hover {
+    background-color: var(--cor-hover-after);
+    transition: background-color 0.35s ease, color 0.35s ease;
+    transform: scale(1.05);
+
+}
+
+
+
+/* CABEÇALHO EXCLUSIVO DO PDF */
+.pdf__cabecalho {
+    padding-bottom: 15px;
+    margin-bottom: 18px;
+    border-bottom: 2px solid var(--cor-primaria);
+    color: #000;
+    font-family: Arial, sans-serif;
+}
+
+.pdf__cabecalho h1 {
+    font-size: 22pt;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.pdf__subtitulo {
+    font-size: 11pt;
+    margin-bottom: 12px;
+    color: #444;
+}
+
+.pdf__contatos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px 18px;
+}
+
+.pdf__contatos span {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 10pt;
+    color: #333;
+}
+
+.pdf__contatos i {
+    color: #315D85;
+}
+
+/* FORMATAÇÃO DO CURRÍCULO EM PDF */
+.pdf__documento {
+    width: 100%;
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    background: #ffffff;
+    color: #222222;
+    font-family: Arial, sans-serif;
+    font-size: 11pt;
+    line-height: 1.4;
+}
+
+/* CABEÇALHO */
+.pdf__documento .pdf__cabecalho {
+    margin-bottom: 15px;
+    padding-bottom: 12px;
+}
+
+.pdf__documento .pdf__cabecalho h1 {
+    font-size: 22pt;
+    margin-bottom: 5px;
+}
+
+.pdf__documento .pdf__subtitulo {
+    font-size: 11pt;
+    margin-bottom: 12px;
+}
+
+.pdf__documento .pdf__contatos {
+    gap: 8px 18px;
+}
+
+.pdf__documento .pdf__contatos span {
+    font-size: 10pt;
+}
+
+/* CONTEÚDO PRINCIPAL */
+.pdf__documento .pdf__curriculo {
+    display: block;
+    width: 100%;
+    max-width: none;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.pdf__documento .container__text {
+    width: 100%;
+    max-width: none;
+}
+
+/* TÍTULO PRINCIPAL */
+.pdf__documento .container__text__title {
+    font-size: 19pt;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+/* TÍTULOS DAS SEÇÕES */
+.pdf__documento .sobre__titulo {
+    font-size: 14pt;
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+/* NUMERAÇÃO DAS SEÇÕES */
+.pdf__documento .sobre__numero {
+    font-size: 11pt;
+    font-weight: bold;
+}
+
+/* TEXTOS */
+.pdf__documento p,
+.pdf__documento li {
+    font-size: 11pt;
+    line-height: 1.4;
+}
+
+.pdf__documento ul {
+    padding-left: 20px;
+}
+
+.pdf__documento li {
+    margin-bottom: 4px;
+}
+
+/* ESPAÇAMENTO ENTRE SEÇÕES */
+.pdf__documento .sobre__secao {
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+}
+
+
+/* CONTROLE DE QUEBRAS DE PÁGINA */
+
+/* Evita separar o título do conteúdo que vem depois */
+.pdf__documento .sobre__titulo {
+    break-after: avoid;
+    page-break-after: avoid;
+}
+
+/* Evita dividir pequenos blocos de conteúdo */
+.pdf__documento p,
+.pdf__documento li {
+    orphans: 3;
+    widows: 3;
+}
+
+/* Evita dividir itens de listas */
+.pdf__documento li {
+    break-inside: avoid;
+    page-break-inside: avoid;
+}
+
+/* Evita separar o título principal */
+.pdf__documento .container__text__title {
+    break-after: avoid;
+    page-break-after: avoid;
+}
+
 
 .projetos {
     width: 100%;
@@ -229,19 +496,19 @@ img{
 .rodape {
     width: 100%;
     clear: both;
-    padding: 0.4rem 0.9rem;
+    padding: 0.9rem 0.9rem;
 
     font-family: var(--font-primaria);
-    font-size: clamp(1rem, 2vw, 1.25rem);
+    font-size: clamp(1rem, 1.15vw, 1.20rem);
     color: var(--cor-primaria);
-    background-color: var(--cor-tercearia);
+    background-color: var(--cor-secundaria);
 
     text-align: center;
 }
 
 .rodape__titulo{
     font-family: var(--font-secundaria);
-    font-size: 1.25rem;
+    font-size: 1.15rem;
     margin-bottom: 1.5rem;
 }
 
