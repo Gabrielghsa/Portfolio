@@ -289,7 +289,7 @@ img{
 
 }
 
-/* CABEÇALHO EXCLUSIVO DO PDF */
+
 .pdf__cabecalho {
     padding-bottom: 15px;
     margin-bottom: 18px;
@@ -328,7 +328,7 @@ img{
     color: #315D85;
 }
 
-/* FORMATAÇÃO DO CURRÍCULO EM PDF */
+
 .pdf__documento {
     width: 100%;
     padding: 0;
@@ -341,7 +341,7 @@ img{
     line-height: 1.4;
 }
 
-/* CABEÇALHO */
+
 .pdf__documento .pdf__cabecalho {
     margin-bottom: 15px;
     padding-bottom: 12px;
@@ -365,7 +365,7 @@ img{
     font-size: 10pt;
 }
 
-/* CONTEÚDO PRINCIPAL */
+
 .pdf__documento .pdf__curriculo {
     display: block;
     width: 100%;
@@ -381,27 +381,27 @@ img{
     max-width: none;
 }
 
-/* TÍTULO PRINCIPAL */
+
 .pdf__documento .container__text__title {
     font-size: 19pt;
     font-weight: bold;
     margin-bottom: 14px;
 }
 
-/* TÍTULOS DAS SEÇÕES */
+
 .pdf__documento .sobre__titulo {
     font-size: 14pt;
     font-weight: bold;
     margin-bottom: 7px;
 }
 
-/* NUMERAÇÃO DAS SEÇÕES */
+
 .pdf__documento .sobre__numero {
     font-size: 11pt;
     font-weight: bold;
 }
 
-/* TEXTOS */
+
 .pdf__documento p,
 .pdf__documento li {
     font-size: 11pt;
@@ -416,77 +416,59 @@ img{
     margin-bottom: 4px;
 }
 
-/* ESPAÇAMENTO ENTRE SEÇÕES */
+
 .pdf__documento .sobre__secao {
     margin-bottom: 18px;
     padding-bottom: 10px;
 }
 
-
-/* CONTROLE DE QUEBRAS DE PÁGINA */
-
-/* Evita separar o título do conteúdo que vem depois */
 .pdf__documento .sobre__titulo {
     break-after: avoid;
     page-break-after: avoid;
 }
 
-/* Evita dividir pequenos blocos de conteúdo */
 .pdf__documento p,
 .pdf__documento li {
     orphans: 3;
     widows: 3;
 }
 
-/* Evita dividir itens de listas */
 .pdf__documento li {
     break-inside: avoid;
     page-break-inside: avoid;
 }
 
-/* Evita separar o título principal */
 .pdf__documento .container__text__title {
     break-after: avoid;
     page-break-after: avoid;
 }
 
-
-/* CONTROLE DAS QUEBRAS DE PÁGINA */
-
-/* Mantém os títulos próximos do conteúdo */
 .pdf__documento .sobre__titulo {
     break-after: avoid;
     page-break-after: avoid;
 }
 
-/* Evita dividir experiências, projetos e cursos */
 .pdf__documento li {
     break-inside: avoid;
     page-break-inside: avoid;
 }
 
-/* Evita dividir parágrafos pequenos */
 .pdf__documento p {
     orphans: 3;
     widows: 3;
 }
 
-/* Mantém a descrição da carga horária unida */
 .pdf__documento .container__text__formacao > p {
     break-inside: avoid;
     page-break-inside: avoid;
 }
 
-/* Evita dividir seções menores */
 .pdf__documento .sobre__secao:nth-of-type(2),
 .pdf__documento .sobre__secao:nth-of-type(3),
 .pdf__documento .sobre__secao:nth-of-type(7) {
     break-inside: avoid;
     page-break-inside: avoid;
 }
-
-
-
 
 .projetos {
     width: 100%;
