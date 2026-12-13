@@ -26,13 +26,9 @@ const cabecalho = document.querySelector(".cabecalho");
 const iconeMenu = botaoMenu.querySelector("i");
 
 botaoMenu.addEventListener("click", () => {
-
     cabecalho.classList.toggle("aberto");
-
     const menuAberto = cabecalho.classList.contains("aberto");
-
     botaoMenu.setAttribute("aria-expanded", menuAberto);
-
     if (menuAberto) {
         iconeMenu.classList.replace("fa-bars", "fa-xmark");
         botaoMenu.setAttribute("aria-label", "Fechar menu");
