@@ -21,6 +21,7 @@
     --cor-hover-after: #2ca08e; 
     --cor-icon-code: #ccd0d8c7;
     --cor-botao-pdf:#28978a;
+    --cor-cards: #45484d;
 
     /* --font-primaria: 'Times New Roman', Times, serif;
     --font-secundaria: 'Krona one', sans-serif; */
@@ -42,6 +43,7 @@ body.dark{
     --cor-hover: #f9f1fb;
     --cor-hover-after: #5eead4; 
     --cor-icon-code: #9dbbf863;
+    --cor-cards: #b6c3ddc7;
 }
 
 .button {
@@ -78,10 +80,12 @@ body.dark{
 
 
 body{
-    
     background-color: var(--cor-primaria);
     color: var(--cor-secundaria);
     transition: background-color 0.65s ease, color 0.65s ease;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 img{
@@ -292,7 +296,8 @@ img{
    
 }
 
-.container{
+/* .container{
+    display: flex;
     width: 100%;
     max-width: 1600px;
     margin: 0 auto;
@@ -300,6 +305,68 @@ img{
     display: flex;
     align-items: flex-start;
     gap: clamp(2rem, 5vw, 5rem);
+    flex: 1;
+} */
+
+.container {
+    width: 100%;
+    max-width: 1600px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+        "texto icone"
+        "tecnologias .";
+    align-items: center;
+    gap: 2rem;
+    padding: clamp(2rem, 5vw, 5rem) clamp(1.5rem, 8vw, 8rem);
+}
+
+.container__text {
+    grid-area: texto;
+}
+
+.icone-code {
+    grid-area: icone;
+}
+
+.container__tecnologias {
+    grid-area: tecnologias;
+}
+
+.container__tecnologias {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.container__tecnologia {
+    width: 65px;
+    height: 75px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--cor-cards);
+    color: var(--cor-primaria);
+    border: 2px solid var(--cor-tercearia);
+    border-radius: 12px;
+    font-size: 2.5rem;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.container__tecnologia:hover {
+    transform: translateY(-5px);
+    background-color: var(--cor-tercearia);
+}
+
+.container__tecnologia span {
+    font-size: 2rem;
+    font-weight: bold;
 }
 
 .container__apresentacao {
@@ -333,6 +400,9 @@ img{
 }
 
 .container__links__titulo{
+    width: 100%;
+    flex-basis: 100%;
+    text-align: center;
     font-family: var(--font-secundaria);
     font-weight: 400;
     font-size: clamp(1.1rem, 2.5vw, 1.5rem);
@@ -340,10 +410,14 @@ img{
 
 .container__links{
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
     align-items: center;
     gap: 1.5rem;
     width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
 }
 
 .container__links__link{
@@ -352,12 +426,14 @@ img{
     justify-content: center;
     gap: 0.75rem;
     width: 100%;
-    max-width: 350px;
+    max-width: 150px;
+    flex-shrink: 0;
     padding: 1rem;
     text-align: center;
     color: var(--cor-secundaria);
     border: 2px solid var(--cor-tercearia);
     border-radius: 8px;
+    box-shadow: 0px 0px 1px 1px var(--cor-secundaria);
     font-size: 1.25rem;
     text-decoration: none;
     font-family: var(--font-primaria);
@@ -671,41 +747,40 @@ img{
 
 
 .rodape {
+    margin-top: auto;
     width: 100%;
     clear: both;
-    padding: 0.9rem 0.9rem;
-
+    padding: 0.8rem 0.9rem;
     font-family: var(--font-primaria);
-    font-size: clamp(1rem, 1.15vw, 1.20rem);
+    font-size: clamp(1.2rem, 1.15vw, 1.20rem);
     color: var(--cor-primaria);
     background-color: var(--cor-secundaria);
-
     text-align: center;
 }
 
 .rodape__titulo{
     font-family: var(--font-secundaria);
     font-size: 1.15rem;
-    margin-bottom: 1.5rem;
+    margin-bottom: 0.7rem;
 }
 
 .rodape__informacoes {
     list-style: none;
-
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    max-width: 650px;
+    max-width: 750px;
     margin: 0 auto;
-    gap: 1.25rem, 2rem;
+    gap: 0.2rem 3.5rem;
     align-items: center;
 }
 
 .rodape__item {
+    width: 100%;
     display: flex;
     align-items: center;
-    gap: 0.75rem;
+    gap: 1.1rem;
     text-align: left;
-    line-height: 1.5;
+    line-height: 1.8;
 }
 
 .rodape__item i {
@@ -733,12 +808,20 @@ img{
         width: 70%;
         max-width: 350px;
     }
+
 }
 
 @media (max-width: 600px) {
     .rodape__informacoes {
         grid-template-columns: 1fr;
         max-width: 350px;
+        gap: 0.2rem;
+    }
+
+    .rodape__item {
+        white-space: nowrap;
+        gap: 0.8rem;
+        font-size: clamp(0.9rem, 3.5vw, 1.1rem);
     }
 
     .rodape__item--localizacao {
@@ -784,5 +867,87 @@ img{
     .cabecalho__menu_link {
         display: block;
         text-align: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .container__links {
+        flex-direction: row;
+        gap: 2rem;
+    }
+
+    .container__links__link {
+        width: auto;
+        max-width: none;
+        padding: 0;
+        border: none;
+        box-shadow: none;
+        font-size: 0;
+        transition: color 0.3s ease, transform 0.3s ease;
+    }
+
+    .container__links__link i {
+        font-size: 1.8rem;
+    }
+
+    .container__links__link:hover {
+        background-color: transparent;
+        color: var(--cor-hover);
+        transform: translateY(-3px);
+    }
+}
+
+/* @media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "texto"
+            "icone"
+            "tecnologias";
+
+        justify-items: center;
+    }
+
+    .container__text {
+        width: 100%;
+    }
+
+    .container__tecnologias {
+        gap: 1rem;
+    }
+
+    .container__tecnologia {
+        width: 60px;
+        height: 60px;
+        font-size: 2rem;
+    }
+} */
+
+@media (max-width: 768px) {
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "texto"
+            "icone"
+            "tecnologias";
+
+        justify-items: center;
+    }
+
+    .container__text {
+        width: 100%;
+    }
+
+    .container__tecnologias {
+        gap: 0.5rem;
+        flex-wrap: wrap;
+    }
+
+    .container__tecnologia {
+        width: 60px;
+        height: 60px;
+        min-width: 0;
+        flex: 1;
+        font-size: 2rem;
     }
 }
