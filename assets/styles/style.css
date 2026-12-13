@@ -259,7 +259,7 @@ img{
     position: relative;
 }
 
-/* Botão do menu mobile */
+
 .cabecalho__menu__botao {
     display: none;
     background: none;
@@ -269,7 +269,7 @@ img{
     cursor: pointer;
 }
 
-/* Efeito dos links */
+
 .cabecalho__menu_link:hover {
     color: var(--cor-secundaria);
     transform: translateY(-3px);
