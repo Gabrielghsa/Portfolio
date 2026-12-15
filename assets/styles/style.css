@@ -62,7 +62,7 @@ body.dark{
 
 .button:hover {
     background-color: transparent;
-    color: var(--cor-secundaria);
+    color: var(--cor-hover);
     box-shadow: none;
 }
 
